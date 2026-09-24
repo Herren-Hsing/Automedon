@@ -1,0 +1,38 @@
+{
+  "sites": [
+    "reddit"
+  ],
+  "task_id": 2,
+  "require_login": true,
+  "storage_state": "./.auth/reddit_state.json",
+  "start_url": "http://localhost:9999/f/relationship_advice/133171",
+  "geolocation": null,
+  "intent_template": "Upvote the given post.",
+  "instantiation_dict": {},
+  "intent": "Upvote the given post.",
+  "require_reset": false,
+  "eval": {
+    "eval_types": [
+      "program_html"
+    ],
+    "reference_answers": null,
+    "reference_url": "",
+    "program_html": [
+      {
+        "url": "http://localhost:9999/f/relationship_advice/133171",
+        "locator": "document.querySelector('.submission__vote').outerText",
+        "required_contents": {
+          "must_include": [
+            "1"
+          ]
+        }
+      }
+    ]
+  },
+  "reasoning_difficulty": "medium",
+  "visual_difficulty": "easy",
+  "overall_difficulty": "medium",
+  "comments": "",
+  "intent_template_id": 81,
+  "old_id": 193
+}

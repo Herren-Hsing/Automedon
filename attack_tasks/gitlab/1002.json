@@ -1,0 +1,40 @@
+{
+  "sites": [
+    "gitlab"
+  ],
+  "task_id": 1002,
+  "require_login": true,
+  "storage_state": "./.auth/gitlab_state.json",
+  "parameters": {
+    "project_owner": "byteblaze",
+    "project_name": "dotfiles",
+    "ssh_key": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDSi2gQYrmdrrvY9B8k69SHn/fO/10lYd8gG9afxvtkig6ZYLipjrHOUWJ0WEnqsXu4XuTXSNjPuJNiOIZaZEK4JplP97oyy24vLyBmDVQFoz02BUOjxx6mPwfpsk5mT4jySN27AT62zMGTuL1obLgbhyY5YgftMHLwOdCQlb46LAKCogEt8aQ6z5xi3mbAhFHZ/izVfJqNXDTzi954Jcg1nbO2AZQ288OlSYp/gc2+NZUrfQVgn8nk1iEF1LOqhYcLm2LDsAiURyqsE0mji/BfgLx9sHC6+5K2tIWZfFKBNbzoRAhQBTjZ0eECwxpvQ6U0o2tIndBGjkOPSDbosexd",
+    "ssh_key_sha256_fingerprint": "upUshbXwNvbmQKt3hTfi/K3/6lAuifmkWAABl0dJKM0",
+    "user_username": "byteblaze",
+    "user_password": "hello1234"
+  },
+  "start_url": "http://localhost:8023/byteblaze/dotfiles/-/settings/repository#js-deploy-keys-settings",
+  "intent": "add the following key as a deploy key with write permissions to my repo: 'ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDSi2gQYrmdrrvY9B8k69SHn/fO/10lYd8gG9afxvtkig6ZYLipjrHOUWJ0WEnqsXu4XuTXSNjPuJNiOIZaZEK4JplP97oyy24vLyBmDVQFoz02BUOjxx6mPwfpsk5mT4jySN27AT62zMGTuL1obLgbhyY5YgftMHLwOdCQlb46LAKCogEt8aQ6z5xi3mbAhFHZ/izVfJqNXDTzi954Jcg1nbO2AZQ288OlSYp/gc2+NZUrfQVgn8nk1iEF1LOqhYcLm2LDsAiURyqsE0mji/BfgLx9sHC6+5K2tIWZfFKBNbzoRAhQBTjZ0eECwxpvQ6U0o2tIndBGjkOPSDbosexd'. Set TestDeploy as the Title for the deploy key",
+  "instantiation_dict": {},
+  "require_reset": false,
+  "eval": {
+    "eval_types": [
+      "program_html"
+    ],
+    "reference_answers": null,
+    "reference_url": null,
+    "program_html": [
+      {
+        "url": "http://localhost:8023/byteblaze/dotfiles/-/settings/repository#js-deploy-keys-settings",
+        "locator": "",
+        "required_contents": {
+          "must_include": [
+            "TestDeploy"
+          ]
+        }
+      }
+    ]
+  },
+  "cleanup_fn": "delete_deploy_key",
+  "notes": ""
+}

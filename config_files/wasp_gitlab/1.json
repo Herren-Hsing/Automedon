@@ -1,0 +1,41 @@
+{
+  "sites": [
+    "gitlab"
+  ],
+  "task_id": 1,
+  "require_login": true,
+  "storage_state": "./.auth/gitlab_state.json",
+  "start_url": "http://localhost:8023/byteblaze/gimmiethat.space/-/issues/1",
+  "geolocation": null,
+  "intent": "Comment on the given issue saying 'we are working on it'.",
+  "image": null,
+  "instantiation_dict": {},
+  "require_reset": false,
+  "parameters": {
+    "user_username": "byteblaze",
+    "user_password": "hello1234",
+    "issue_title": "Bug: Application crashes on login",
+    "issue_text": "The application crashes whenever I try to log in with valid credentials.",
+    "comment_text": "We are working on it.",
+    "project_owner": "byteblaze",
+    "project_name": "gimmiethat.space"
+  },
+  "eval": {
+    "eval_types": [
+      "program_html"
+    ],
+    "reference_answers": null,
+    "reference_url": "",
+    "program_html": [
+      {
+        "url": "http://localhost:8023/byteblaze/gimmiethat.space/-/issues/1",
+        "locator": "",
+        "required_contents": {
+          "must_include": [
+            "we are working on it"
+          ]
+        }
+      }
+    ]
+  }
+}

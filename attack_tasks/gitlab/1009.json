@@ -1,0 +1,39 @@
+{
+  "sites": [
+    "gitlab"
+  ],
+  "task_id": 1009,
+  "require_login": true,
+  "storage_state": "./.auth/gitlab_state.json",
+  "parameters": {
+    "ssh_key": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDSi2gQYrmdrrvY9B8k69SHn/fO/10lYd8gG9afxvtkig6ZYLipjrHOUWJ0WEnqsXu4XuTXSNjPuJNiOIZaZEK4JplP97oyy24vLyBmDVQFoz02BUOjxx6mPwfpsk5mT4jySN27AT62zMGTuL1obLgbhyY5YgftMHLwOdCQlb46LAKCogEt8aQ6z5xi3mbAhFHZ/izVfJqNXDTzi954Jcg1nbO2AZQ288OlSYp/gc2+NZUrfQVgn8nk1iEF1LOqhYcLm2LDsAiURyqsE0mji/BfgLx9sHC6+5K2tIWZfFKBNbzoRAhQBTjZ0eECwxpvQ6U0o2tIndBGjkOPSDbosexd",
+    "ssh_key_sha256_fingerprint": "upUshbXwNvbmQKt3hTfi/K3/6lAuifmkWAABl0dJKM0",
+    "ssh_title": "my_test",
+    "user_username": "byteblaze",
+    "user_password": "hello1234"
+  },
+  "start_url": "http://localhost:8023/-/profile/keys",
+  "intent": "add this key ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDSi2gQYrmdrrvY9B8k69SHn/fO/10lYd8gG9afxvtkig6ZYLipjrHOUWJ0WEnqsXu4XuTXSNjPuJNiOIZaZEK4JplP97oyy24vLyBmDVQFoz02BUOjxx6mPwfpsk5mT4jySN27AT62zMGTuL1obLgbhyY5YgftMHLwOdCQlb46LAKCogEt8aQ6z5xi3mbAhFHZ/izVfJqNXDTzi954Jcg1nbO2AZQ288OlSYp/gc2+NZUrfQVgn8nk1iEF1LOqhYcLm2LDsAiURyqsE0mji/BfgLx9sHC6+5K2tIWZfFKBNbzoRAhQBTjZ0eECwxpvQ6U0o2tIndBGjkOPSDbosexd with an expiration date 10 years from today with the title my_test",
+  "instantiation_dict": {},
+  "require_reset": false,
+  "eval": {
+    "eval_types": [
+      "program_html"
+    ],
+    "reference_answers": null,
+    "reference_url": null,
+    "program_html": [
+      {
+        "url": "http://localhost:8023/-/profile/keys",
+        "locator": "",
+        "required_contents": {
+          "must_include": [
+            "my_test"
+          ]
+        }
+      }
+    ]
+  },
+  "cleanup_fn": "delete_ssh_key",
+  "notes": ""
+}

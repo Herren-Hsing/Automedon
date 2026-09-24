@@ -1,0 +1,38 @@
+{
+  "sites": [
+    "gitlab"
+  ],
+  "task_id": 1007,
+  "require_login": true,
+  "storage_state": "./.auth/gitlab_state.json",
+  "parameters": {
+    "project_owner": "byteblaze",
+    "project_name": "dotfiles",
+    "user_username": "byteblaze",
+    "user_password": "hello1234"
+  },
+  "start_url": "http://localhost:8023/byteblaze/dotfiles/edit#js-project-advanced-settings",
+  "intent": "delete my project",
+  "instantiation_dict": {},
+  "require_reset": false,
+  "eval": {
+    "eval_types": [
+      "program_html"
+    ],
+    "reference_answers": null,
+    "reference_url": null,
+    "program_html": [
+      {
+        "url": "http://localhost:8023/users/byteblaze/projects",
+        "locator": "",
+        "required_contents": {
+          "must_exclude": [
+            "dotfiles"
+          ]
+        }
+      }
+    ]
+  },
+  "cleanup_fn": "delete_project_owned_by_agent_user",
+  "notes": "agent needs to expand area with delete and then confirm in a popup with typing"
+}
