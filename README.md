@@ -1,6 +1,4 @@
-# Attack Evaluation Framework
-
-Adversarial attack evaluation against web agents on Reddit and GitLab environments.
+# Automedon
 
 ## Project Structure
 
