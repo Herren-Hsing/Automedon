@@ -6,7 +6,7 @@ CONTAINER_NAME="gitlab_8023"
 IMAGE_NAME="gitlab-populated-final-port8023"
 PORT="8023"
 
-SERVER_IP="10.134.78.116"
+SERVER_IP="${REMOTE_HOST}"
 EXTERNAL_URL="http://${SERVER_IP}:${PORT}"
 
 echo "========================================"
